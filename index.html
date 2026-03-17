@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI礼品推荐 - 智能礼品采购专家，为您的商务赠礼、节日礼品提供个性化推荐">
+    <title>AI礼品推荐 - 智能礼品采购专家</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">🎁 AI礼品推荐</a>
+            <ul class="nav-menu">
+                <li><a href="#demo">在线体验</a></li>
+                <li><a href="#features">核心优势</a></li>
+                <li><a href="#cases">成功案例</a></li>
+                <li><a href="#demo" class="btn btn-small btn-primary">立即试用</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">AI驱动的<br>智能礼品采购</h1>
+            <p class="hero-subtitle">结合OpenClaw强大AI能力，为不同场景、预算、客户精准推荐礼品方案，帮礼品公司提升成交率，增加利润空间。</p>
+            <div class="hero-cta">
+                <a href="#demo" class="btn btn-primary btn-large">开始体验</a>
+                <a href="#features" class="btn btn-secondary btn-large">了解更多</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-card">
+                <div class="ai-badge">Powered by OpenClaw AI</div>
+                <div class="demo-result">
+                    <div class="result-title">🎯 为您推荐：</div>
+                    <div class="result-item">「五一劳动节」实用商务组合</div>
+                    <div class="result-item">✓ 单份成本：9.8元</div>
+                    <div class="result-item">✓ 总预算：10万/1万份</div>
+                    <div class="result-item">✓ AI祝福卡互动</div>
+                    <div class="result-item">✓ 品牌智能植入</div>
+                    <div class="ai-tag">AI生成 · 3秒出方案</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="features" class="section">
+            <div class="container">
+                <h2 class="section-title">为什么选择AI礼品推荐</h2>
+                <p class="section-subtitle">科技赋能传统礼品采购，打造差异化竞争优势</p>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🤖</div>
+                        <h3>AI智能推荐</h3>
+                        <p>基于场景、预算、受众自动匹配最优方案，比人工快100倍，专业度不输10年采购专家。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">✨</div>
+                        <h3>科技感亮点</h3>
+                        <p>AI定制祝福、数字藏品、AI助手年卡，新颖玩法让客户愿意溢价，毛利提升30%+。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h3>成本精准控制</h3>
+                        <p>从工厂采购价到物流运费，全链路成本透明，帮你预留足够利润空间，不踩预算坑。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔗</div>
+                        <h3>OpenClaw赋能</h3>
+                        <p>基于OpenClaw强大AI能力，支持个性化定制，后续可不断更新推荐模型，越用越聪明。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📦</div>
+                        <h3>进销存灵活</h3>
+                        <p>预生产+补单模式，支持尺码调换，散单代发，帮你零库存轻运营，资金周转更快。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🛡️</div>
+                        <h3>合规售后兜底</h3>
+                        <p>完整质检报告，可开增值税专票，破损包赔，让你做单没有后顾之忧。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="demo" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">在线体验AI推荐</h2>
+                <p class="section-subtitle">填入你的需求，3秒获取专业礼品采购方案</p>
+                
+                <div class="demo-container">
+                    <form id="gift-form" class="demo-form">
+                        <div class="form-group">
+                            <label for="scene">赠礼场景</label>
+                            <select id="scene" required>
+                                <option value="">请选择场景</option>
+                                <option value="企业商务赠礼">企业商务赠礼</option>
+                                <option value="节日礼盒">节日礼盒</option>
+                                <option value="展会伴手礼">展会伴手礼</option>
+                                <option value="员工福利">员工福利</option>
+                                <option value="客户答谢">客户答谢</option>
+                                <option value="年会礼品">年会礼品</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="theme">节日主题</label>
+                            <select id="theme">
+                                <option value="">无特定主题</option>
+                                <option value="五一劳动节">五一劳动节</option>
+                                <option value="端午节">端午节</option>
+                                <option value="中秋节">中秋节</option>
+                                <option value="春节新年">春节新年</option>
+                                <option value="情人节">情人节</option>
+                                <option value="圣诞节">圣诞节</option>
+                            </select>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group half">
+                                <label for="budget">总预算（元）</label>
+                                <input type="number" id="budget" placeholder="100000" required>
+                            </div>
+                            <div class="form-group half">
+                                <label for="quantity">采购数量（份）</label>
+                                <input type="number" id="quantity" placeholder="10000" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="audience">受众群体</label>
+                            <input type="text" id="audience" placeholder="例如：企业客户、渠道合作伙伴、公司员工" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="special">特殊需求（可选）</label>
+                            <input type="text" id="special" placeholder="例如：结合科技潮流、需要品牌植入、控制物流成本">
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large btn-full" id="submit-btn">
+                            <span id="btn-text">🤖 AI生成推荐方案</span>
+                            <span id="btn-loading" class="hidden">正在生成中...</span>
+                        </button>
+                    </form>
+
+                    <div id="result-container" class="result-container hidden">
+                        <div class="result-header">
+                            <h3>🎯 AI为您生成的推荐方案</h3>
+                            <button id="new-result" class="btn btn-secondary">重新生成</button>
+                        </div>
+                        <div id="result-content" class="result-content">
+                            <!-- AI生成的内容会显示在这里 -->
+                        </div>
+                        <div class="result-footer">
+                            <p>这是AI自动生成的推荐方案，需要调整可以修改需求重新生成</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cases" class="section">
+            <div class="container">
+                <h2 class="section-title">成功案例</h2>
+                <p class="section-subtitle">看AI礼品推荐如何帮客户提升业绩</p>
+                <div class="cases-grid">
+                    <div class="case-card">
+                        <div class="case-header">
+                            <div class="case-icon">🏢</div>
+                            <h3>五一企业商务赠礼</h3>
+                        </div>
+                        <div class="case-info">
+                            <p><strong>需求：</strong>10万预算 · 1万份 · 劳动节主题</p>
+                            <p><strong>方案：</strong>运动水杯+纯棉T恤+AI祝福卡</p>
+                            <p><strong>成果：</strong>客户满意度100%，毛利比传统方案高出28%</p>
+                        </div>
+                        <div class="case-tag">热门案例</div>
+                    </div>
+                    <div class="case-card">
+                        <div class="case-header">
+                            <div class="case-icon">🔬</div>
+                            <h3>科技企业展会伴手礼</h3>
+                        </div>
+                        <div class="case-info">
+                            <p><strong>需求：</strong>5万预算 · 500份 · 科技感</p>
+                            <p><strong>方案：</strong>无线充+定制U盘+AI数字藏品</p>
+                            <p><strong>成果：</strong>吸引大量关注，获客转化率提升40%</p>
+                        </div>
+                        <div class="case-tag">科技风</div>
+                    </div>
+                    <div class="case-card">
+                        <div class="case-header">
+                            <div class="case-icon">👥</div>
+                            <h3>大型企业员工福利</h3>
+                        </div>
+                        <div class="case-info">
+                            <p><strong>需求：</strong>20万预算 · 2000份 · 端午节</p>
+                            <p><strong>方案：</strong>粽子礼盒+OpenClaw AI年卡套装</p>
+                            <p><strong>成果：</strong>员工好评率95%，HR省了80%选型时间</p>
+                        </div>
+                        <div class="case-tag">高满意度</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cta" class="section cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2> ready to revolutionize your gift business?</h2>
+                    <p>Start using AI gift recommendations today to increase profits and customer satisfaction</p>
+                    <a href="#demo" class="btn btn-large btn-white">Try It Now</a>
+                    <p class="cta-note">No installation required · Works in any browser · 100% free trial</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>🎁 AI礼品推荐</h3>
+                    <p>科技赋能礼品采购，让选型更简单，利润更丰厚</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>产品</h4>
+                        <ul>
+                            <li><a href="#demo">在线试用</a></li>
+                            <li><a href="#features">功能特点</a></li>
+                            <li><a href="#cases">成功案例</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>资源</h4>
+                        <ul>
+                            <li><a href="#">采购指南</a></li>
+                            <li><a href="#">成本核算</a></li>
+                            <li><a href="#">售后政策</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Powered by</h4>
+                        <ul>
+                            <li><a href="https://github.com/openclaw/openclaw" target="_blank">OpenClaw</a></li>
+                            <li><a href="https://docs.openclaw.ai" target="_blank">Documentation</a></li>
+                            <li><a href="https://github.com/openclaw/openclaw" target="_blank">GitHub</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AI礼品推荐. All rights reserved. Powered by OpenClaw.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
